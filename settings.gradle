@@ -1,0 +1,8 @@
+
+rootProject.name = 'domain-java'
+
+include 'core-domain'
+//include 'adapter-mock'
+include 'adapter-jpa'
+include 'adapter-mongo'
+include 'app'
